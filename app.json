@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "spotune",
+    "name": "Spotune",
     "slug": "spotune",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -18,6 +18,7 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
+      "package": "com.odinga.spotune",
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
@@ -38,11 +39,26 @@
             "backgroundColor": "#000000"
           }
         }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "buildArchs": ["arm64-v8a"]
+          }
+        }
       ]
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "3ef64533-e069-4f2d-a1b9-6bb60728fe57"
+      }
+    },
+    "owner": "kevin-odinga"
   }
 }
